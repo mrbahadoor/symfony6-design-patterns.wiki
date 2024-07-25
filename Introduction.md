@@ -6,13 +6,20 @@ Help to solve common coding problems without the need to "re-invent the wheel".<
 **There are 3 types of design patterns:**
 ### Creational patterns
 **Usage**: help to instantiate objects.<br>
-**Examples:** Factory, Builder, singleton<br><br>
+**Examples:** Factory, Builder, singleton
+
+***
+
 ### Structural patterns
 **Usage**: help organize relationship between objects.<br>
-**Examples:** Decorator pattern
+**Example:** Decorator pattern
+
+***
+
 ### Behavioral patterns
 **Usage**:<br>
-* help solve communication problems between objects
-* Assign specific responsibilities to objects (Single responsibility - SOLID)<br>
+- help solve communication problems between objects<br>
+- Assign specific responsibilities to objects (Single responsibility - SOLID)<br>
+
 **Examples:** Strategy, Observer
 
