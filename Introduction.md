@@ -19,7 +19,7 @@ Help to solve common coding problems without the need to "re-invent the wheel".<
 ### Behavioral patterns
 **Usage**:<br>
 - help solve communication problems between objects<br>
-- Assign specific responsibilities to objects (Single responsibility - SOLID)<br>
+- Assign specific responsibilities to objects ([Single Responsibility](https://github.com/mrbahadoor/symfony5-solid/wiki/1.-Single-Responsibility-Principle) - SOLID)<br>
 
 **Examples:** Strategy, Observer
 
